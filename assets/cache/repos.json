@@ -1,44 +1,44 @@
 [
   {
-    "name": "stellio",
-    "description": "Local-first Linux desktop career agent: daily job discovery, truthful tailored LaTeX resumes and cover letters, skill audit, referrals and an application tracker.",
-    "language": "TypeScript",
-    "stars": 0,
-    "forks": 0
-  },
-  {
-    "name": "Pothole-Detection-And-Automated-Repair",
-    "description": "End-to-end Edge-AI robotics system for real-time pothole detection, 3D depth mapping, volume estimation, and automated repair",
+    "name": "memento",
+    "description": "Turn your own computer into a private photo gallery for an event. Photos are sorted on your machine, guests open their gallery in the browser, and nothing goes to a cloud.",
     "language": "Python",
     "stars": 0,
     "forks": 0
   },
   {
-    "name": "DevFlow",
-    "description": "Autonomous, AI-orchestrated engineering platform automating the software development lifecycle across issue trackers, Git, and CI",
-    "language": "JavaScript",
+    "name": "orchard",
+    "description": "Orchard \u2014 iPhone and iPad on Linux: import photos and prove they arrived, make and read backups, exchange files and the clipboard. No account, no cloud, no app on the phone.",
+    "language": "Rust",
     "stars": 0,
     "forks": 0
   },
   {
-    "name": "Licence-Plate-Detection-YOLOv8",
-    "description": "High-performance Automatic License Plate Recognition (ALPR) system utilizing YOLOv8 for detection and OCR extraction",
-    "language": "Jupyter Notebook",
+    "name": "ternix",
+    "description": "Ternix \u2014 One terminal. Everything. A modern cross-platform SSH & remote session manager.",
+    "language": "TypeScript",
+    "stars": 5,
+    "forks": 0
+  },
+  {
+    "name": "signalbox",
+    "description": "Your Bluetooth LED strip shows what Claude Code and Codex are doing. Ambient scenes, media and weather light for BJ_LED strips on Linux.",
+    "language": "Python",
     "stars": 0,
     "forks": 0
   },
   {
     "name": "Knot",
-    "description": "",
+    "description": "Share files and watch videos together in a private room, straight from browser to browser over WebRTC. No account, no install.",
     "language": "JavaScript",
     "stars": 0,
     "forks": 0
   },
   {
-    "name": "Secure-Client-Server-SSL-RSA-AES-QKD",
-    "description": "Multi-layered secure client-server communication suite unifying Quantum Key Distribution (QKD) and hybrid classical cryptography",
-    "language": "Python",
-    "stars": 0,
+    "name": "bloom",
+    "description": "Bloom \u2014 A floating, draggable glass bud desktop utility with a dynamic dial for interactive folder navigation",
+    "language": "JavaScript",
+    "stars": 1,
     "forks": 0
   }
 ]
